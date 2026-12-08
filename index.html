@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHITHANHDEV | Trang giải trí</title>
+  <meta name="description" content="CHITHANHDEV — trang giải trí của Phạm Chí Thành.">
+  <meta name="theme-color" content="#140c2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo"><img src="favicon.svg" alt="" width="36" height="36">CHITHANH<span>DEV</span></a>
+      <button class="menu-btn" aria-label="Mở menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+      <nav id="nav" class="nav" aria-label="Chính">
+        <a href="#about">Giới thiệu</a>
+        <a href="#topics">Chuyên mục</a>
+        <a href="#game">Mini game</a>
+        <a href="#process">Cách tham gia</a>
+        <a href="#faq">Hỏi đáp</a>
+        <a href="#contact" class="btn btn--accent btn--sm">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="container hero__grid">
+        <div>
+          <p class="badge enter" style="--d:.1s"><i></i>Nội dung giải trí · Việt Nam</p>
+          <h1 class="enter" style="--d:.2s">Giải trí mỗi ngày,<br>vui theo <em>cách của bạn</em>.</h1>
+          <p class="hero__sub enter" style="--d:.35s">CHITHANHDEV là nơi để bạn <span class="typed" data-words="thư giãn.|cười thật to.|chơi game.|khám phá điều mới.">thư giãn.</span></p>
+          <div class="hero__actions enter" style="--d:.5s">
+            <a href="#topics" class="btn btn--accent magnetic">Khám phá ngay</a>
+            <a href="#game" class="btn btn--ghost magnetic">Chơi thử</a>
+          </div>
+          <ul class="checks enter" style="--d:.65s"><li>Không cần đăng ký</li><li>Chơi ngay trên trình duyệt</li><li>Dùng tốt trên điện thoại</li></ul>
+        </div>
+        <div class="stage enter" style="--d:.4s" aria-hidden="true">
+          <div class="screen">
+            <div class="screen__dots"><i></i><i></i><i></i></div>
+            <div class="screen__play"></div>
+            <div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <span class="chip chip--1">🎬</span><span class="chip chip--2">🎮</span><span class="chip chip--3">🎵</span><span class="chip chip--4">😂</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <ul class="stats reveal">
+        <li><b data-count="4">4</b><span>Chuyên mục giải trí</span></li>
+        <li><b data-count="1">1</b><span>Mini game chơi ngay</span></li>
+        <li><b><span data-count="20">20</span>s</b><span>Mỗi lượt thử thách</span></li>
+        <li><b>VN</b><span>Thực hiện tại Việt Nam</span></li>
+      </ul>
+    </div>
+
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="portrait reveal">
+          <div class="avatar" aria-hidden="true"><span>CT</span></div>
+          <p class="portrait__tag"><b>PHẠM CHÍ THÀNH</b>CHITHANHDEV</p>
+        </div>
+        <div class="reveal" style="--d:.15s">
+          <p class="eyebrow">Giới thiệu</p>
+          <h2>Một góc nhỏ để nghỉ ngơi và vui vẻ.</h2>
+          <p class="lead">Xin chào! Mình là Phạm Chí Thành. CHITHANHDEV là nơi mình dành cho những nội dung giải trí, để bạn ghé qua và vui hơn một chút.</p>
+          <ul class="checks checks--col"><li>Nội dung nhẹ nhàng, dễ xem</li><li>Giao diện gọn, dễ dùng</li><li>Luôn lắng nghe góp ý của bạn</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;</span>
+        <span>🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;🎬 PHIM ẢNH ★ 🎵 ÂM NHẠC ★ 🎮 GAME ★ 😂 HÀI HƯỚC ★&nbsp;</span>
+      </div>
+    </div>
+
+    <section class="section section--tint" id="topics">
+      <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Chuyên mục</p>
+        <h2>Thế giới giải trí</h2>
+        <p class="lead">Chọn món bạn thích và bắt đầu cuộc vui.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal" style="--d:0.0s">
+          <div class="card__icon">🎬</div>
+          <h3>Phim ảnh</h3>
+          <p>Những thước phim hay cho buổi tối thảnh thơi.</p>
+          <ul class="tags"><li>Phim hay</li><li>Trailer</li><li>Cảm nhận</li></ul>
+        </article>
+        <article class="card reveal" style="--d:0.1s">
+          <div class="card__icon">🎵</div>
+          <h3>Âm nhạc</h3>
+          <p>Giai điệu giúp bạn nạp lại năng lượng.</p>
+          <ul class="tags"><li>Playlist</li><li>Thư giãn</li><li>Sôi động</li></ul>
+        </article>
+        <article class="card reveal" style="--d:0.2s">
+          <div class="card__icon">🎮</div>
+          <h3>Game</h3>
+          <p>Thử thách phản xạ và phá kỷ lục của chính mình.</p>
+          <ul class="tags"><li>Mini game</li><li>Phản xạ</li><li>Kỷ lục</li></ul>
+        </article>
+        <article class="card reveal" style="--d:0.3s">
+          <div class="card__icon">😂</div>
+          <h3>Hài hước</h3>
+          <p>Một chút tiếng cười cho ngày bớt căng thẳng.</p>
+          <ul class="tags"><li>Clip vui</li><li>Ảnh chế</li><li>Chuyện cười</li></ul>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="game">
+      <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Mini game</p>
+        <h2>Thử thách Bắt sao</h2>
+        <p class="lead">Chạm vào ngôi sao nhiều nhất có thể trong 20 giây.</p>
+      </div>
+      <div class="game reveal">
+        <div class="game__bar">
+          <span>Điểm: <b id="score">0</b></span>
+          <span>Thời gian: <b id="time">20</b>s</span>
+          <span>Kỷ lục: <b id="best">0</b></span>
+        </div>
+        <div class="game__arena" id="arena">
+          <button class="game__star" id="star" aria-label="Bắt ngôi sao" hidden>⭐</button>
+          <div class="game__overlay" id="overlay">
+            <p id="message" aria-live="polite">Sẵn sàng chưa?</p>
+            <button class="btn btn--accent" id="start">Bắt đầu</button>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Cách tham gia</p>
+        <h2>Ba bước là vui</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3>Chọn chuyên mục</h3><p>Phim, nhạc, game hay hài hước, tùy tâm trạng của bạn.</p></li>
+        <li class="reveal" style="--d:.15s"><h3>Thưởng thức</h3><p>Xem, nghe, chơi thử và phá kỷ lục của chính mình.</p></li>
+        <li class="reveal" style="--d:.3s"><h3>Góp ý</h3><p>Gửi cho mình ý tưởng nội dung bạn muốn thấy.</p></li>
+      </ol>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="faq">
+      <div class="container container--narrow">
+      <div class="section__head reveal">
+        <p class="eyebrow">Hỏi đáp</p>
+        <h2>Câu hỏi thường gặp</h2>
+      </div>
+        <details class="faq__item reveal"><summary>CHITHANHDEV là gì?</summary><p>Là trang giải trí của Phạm Chí Thành.</p></details>
+        <details class="faq__item reveal"><summary>Chơi mini game có cần đăng ký không?</summary><p>Không. Bạn mở trang và bấm “Bắt đầu” là chơi được.</p></details>
+        <details class="faq__item reveal"><summary>Điểm kỷ lục được lưu ở đâu?</summary><p>Chỉ lưu trong trình duyệt trên thiết bị của bạn.</p></details>
+        <details class="faq__item reveal"><summary>Làm sao để góp ý nội dung?</summary><p>Bạn gửi email hoặc dùng form liên hệ bên dưới.</p></details>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container reveal">
+        <h2>Bạn có ý tưởng giải trí hay?</h2>
+        <p>Gửi cho mình, biết đâu nó sẽ xuất hiện trên trang.</p>
+        <a href="#contact" class="btn btn--light magnetic">Gửi góp ý</a>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container split split--top">
+        <div class="reveal">
+          <p class="eyebrow">Liên hệ</p>
+          <h2>Nói chuyện với mình nhé.</h2>
+          <dl class="info">
+            <dt>Họ tên</dt><dd>PHẠM CHÍ THÀNH</dd>
+            <dt>Email</dt><dd><a href="mailto:urban.khoa9@gmail.com">urban.khoa9@gmail.com</a> <button class="copy" data-copy="urban.khoa9@gmail.com">Sao chép</button></dd>
+            <dt>Địa chỉ</dt><dd>Thôn Tân Thị, Cảnh Hóa, Quảng Trạch - 510000, Việt Nam (VN)</dd>
+          </dl>
+        </div>
+        <form class="form reveal" style="--d:.15s" id="contact-form">
+          <label>Tên của bạn<input name="name" required autocomplete="name"></label>
+          <label>Tiêu đề<input name="subject" required></label>
+          <label>Nội dung<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn--accent" type="submit">Soạn email</button>
+          <p class="form__note">Nút này mở ứng dụng email trên máy bạn để gửi đi.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="logo"><img src="favicon.svg" alt="" width="36" height="36">CHITHANH<span>DEV</span></a>
+        <p>Trang giải trí của Phạm Chí Thành.</p>
+      </div>
+      <nav aria-label="Khám phá">
+        <h4>Khám phá</h4>
+        <a href="#about">Giới thiệu</a>
+        <a href="#topics">Chuyên mục</a>
+        <a href="#game">Mini game</a>
+      </nav>
+      <nav aria-label="Pháp lý">
+        <h4>Pháp lý</h4>
+        <a href="privacy.html">Chính sách bảo mật</a>
+        <a href="terms.html">Điều khoản sử dụng</a>
+      </nav>
+      <div>
+        <h4>Liên hệ</h4>
+        <a href="mailto:urban.khoa9@gmail.com">urban.khoa9@gmail.com</a>
+        <address>Thôn Tân Thị, Cảnh Hóa, Quảng Trạch - 510000, Việt Nam (VN)</address>
+      </div>
+    </div>
+    <p class="container footer__copy">© <span id="year">2026</span> CHITHANHDEV. Phạm Chí Thành.</p>
+  </footer>
+  <button class="to-top" aria-label="Lên đầu trang">↑</button>
+</body>
+</html>
